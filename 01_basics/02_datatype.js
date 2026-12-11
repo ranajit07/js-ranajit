@@ -17,6 +17,7 @@ let symbol=Symbol("unique") // unique symbol //unque symbol
 
 
 console.log(typeof name )
+console.log(typeof hobbies )
 
 
 

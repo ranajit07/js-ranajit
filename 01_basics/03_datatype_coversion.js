@@ -38,3 +38,24 @@ console.log(typeof numValue2) //number
 let strNum2=String(numValue2) // using String() function
 console.log(strNum2) // "123"
 console.log(typeof strNum2) // string
+
+
+// ***********************OPERATIONS***********************
+console.log("=================Addition Operations=====================");
+let num1=10
+let num2=20
+let sum=num1+num2 // addition
+console.log(sum) // 30
+
+console.
+log("=================NegativeOperations=====================");
+let value=10
+let negNum1= -value // negative
+console.log(negNum1) // -10
+
+console.
+log("=================string Operations=====================");
+let str1="ranajit"
+let str2="choudhury"
+let str3= str1+" "+str2 // 
+console.log(str3) //ranajitchoudhury
