@@ -19,6 +19,7 @@ console.log(fruits); // Output: ["Apple", "Banana", "Cherry"]
 console.log(fruits.includes("Mango")); // Output: false
 console.log(fruits.includes("Cherry")); // Output: true
 
+console.log("=====================================")
 
 const numbers = [1, 2, 3, 4, 5,6,7,8,9,10];
 // Iterating over an array
@@ -36,6 +37,7 @@ console.log(numbers.splice(3, 3)) // removes 3 elements starting from index 1 an
 
 
 //array methods like map, filter, reduce, etc. are also available for arrays in JavaScript.
+console.log("=====================================")
 
 const arr1 = [1, 2, 3, 4, 5];
 const arr2 =[6, 7, 8, 9, 10];
