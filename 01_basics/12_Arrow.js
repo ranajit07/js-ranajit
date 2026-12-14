@@ -25,7 +25,7 @@ function a(){
 a()
 
 
-//Arrow fuction
+//Arrow function
 
 const addtwo =(num1 , num2) => {
     return num1 + num2
