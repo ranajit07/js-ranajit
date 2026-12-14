@@ -72,3 +72,17 @@ console.log(Object.values(mergedObj));
 console.log(Object.entries(mergedObj)); // Output: [ [ 'a', 1 ], [ 'b', 3 ], [ 'c', 4 ] ] (an array of key-value pairs)
 
 console.log(mergedObj.hasOwnProperty('a')) // Output: true (checks if the object has the property 'a')
+
+
+//Object destructuring is a feature in JavaScript that allows you to extract values from objects and assign them to variables in a more concise way. It can be used to extract properties from an object and assign them to variables with the same name as the property, or to assign them to variables with different names.
+
+const user = {
+    name: "Ranajit",
+    email: "ranajit@gmail"}
+
+const {email} = user
+console.log(email);
+
+const {email: email_rename} = user
+console.log(email_rename);
+

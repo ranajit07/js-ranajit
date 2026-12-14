@@ -18,3 +18,5 @@ accountCity="Bangalore"
 
 console.log(accountId)
 console.table([accountId,accEmail,accPassword,accountCity,accState])
+
+
